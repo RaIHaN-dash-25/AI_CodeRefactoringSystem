@@ -1,0 +1,10 @@
+{
+  "service_name": "settings",
+  "depends_on": [],
+  "vetoed": false,
+  "veto_reason": "",
+  "copied_files": 1,
+  "rationale": "Grouped from domain 'settings' using weighted static signals (paths, imports, routes, entities).",
+  "llm_used": false,
+  "llm_refactor_notes_file": ""
+}

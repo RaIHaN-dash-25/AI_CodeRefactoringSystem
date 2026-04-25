@@ -1,0 +1,524 @@
+{
+  "performance": {
+    "agent_timings_seconds": {
+      "architect_agent": 1.784,
+      "dependency_agent": 0.313,
+      "refactor_agent": 43.769,
+      "test_agent": 1.992
+    },
+    "total_execution_seconds": 109.296,
+    "llm_calls": 30,
+    "llm_cache_hits": 23,
+    "llm_cache_hit_rate": 0.767,
+    "avg_llm_call_time_seconds": 0.0,
+    "files_analyzed": 10384,
+    "total_file_size_kb": 54283.2
+  },
+  "repo_profile": {
+    "total_files": 10384,
+    "total_lines_of_code_estimate": 1230229,
+    "avg_file_size_bytes": 5353.04,
+    "max_file_size_bytes": 952478,
+    "language_distribution": {
+      "other": 805,
+      "ruby": 2,
+      "python": 2,
+      "javascript": 10,
+      "java": 9175,
+      "kotlin": 390
+    },
+    "framework_count": 2,
+    "route_count": 0,
+    "entity_count": 17568
+  },
+  "coupling": {
+    "total_dependencies": 13,
+    "avg_dependencies_per_service": 0.28,
+    "max_dependencies": 2,
+    "circular_dependencies_count": 0,
+    "circular_dependency_chains": [],
+    "coupling_intensity": 0.006,
+    "cohesion_score": 0.999,
+    "shared_file_ratio": 0.181
+  },
+  "ai": {
+    "llm_enabled": true,
+    "files_with_confidence": 10384,
+    "avg_file_confidence": 0.987,
+    "avg_service_confidence": 0.971,
+    "vetoed_services": 0,
+    "llm_success_rate": 0.767,
+    "reasoning_mode": "hybrid_fallback"
+  },
+  "service_quality": [
+    {
+      "service_name": "spring-context",
+      "file_count": 1547,
+      "total_size_bytes": 6940934,
+      "outbound_dependencies": 2,
+      "inbound_dependencies": 0,
+      "isolation_score": 0.978,
+      "extraction_risk": "medium",
+      "confidence": 0.988
+    },
+    {
+      "service_name": "spring-test",
+      "file_count": 1465,
+      "total_size_bytes": 6167021,
+      "outbound_dependencies": 1,
+      "inbound_dependencies": 0,
+      "isolation_score": 0.989,
+      "extraction_risk": "low",
+      "confidence": 0.984
+    },
+    {
+      "service_name": "spring-web",
+      "file_count": 1259,
+      "total_size_bytes": 7512043,
+      "outbound_dependencies": 1,
+      "inbound_dependencies": 0,
+      "isolation_score": 0.989,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "spring-core",
+      "file_count": 1138,
+      "total_size_bytes": 7040978,
+      "outbound_dependencies": 1,
+      "inbound_dependencies": 0,
+      "isolation_score": 0.989,
+      "extraction_risk": "low",
+      "confidence": 0.989
+    },
+    {
+      "service_name": "spring-beans",
+      "file_count": 662,
+      "total_size_bytes": 4154167,
+      "outbound_dependencies": 1,
+      "inbound_dependencies": 0,
+      "isolation_score": 0.989,
+      "extraction_risk": "low",
+      "confidence": 0.989
+    },
+    {
+      "service_name": "spring-webmvc",
+      "file_count": 661,
+      "total_size_bytes": 5047771,
+      "outbound_dependencies": 1,
+      "inbound_dependencies": 0,
+      "isolation_score": 0.989,
+      "extraction_risk": "low",
+      "confidence": 0.989
+    },
+    {
+      "service_name": "spring-webflux",
+      "file_count": 499,
+      "total_size_bytes": 4210250,
+      "outbound_dependencies": 1,
+      "inbound_dependencies": 0,
+      "isolation_score": 0.989,
+      "extraction_risk": "low",
+      "confidence": 0.989
+    },
+    {
+      "service_name": "framework-docs",
+      "file_count": 496,
+      "total_size_bytes": 607361,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.988
+    },
+    {
+      "service_name": "spring-jdbc",
+      "file_count": 388,
+      "total_size_bytes": 2136307,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "spring-messaging",
+      "file_count": 371,
+      "total_size_bytes": 2092089,
+      "outbound_dependencies": 1,
+      "inbound_dependencies": 0,
+      "isolation_score": 0.989,
+      "extraction_risk": "low",
+      "confidence": 0.975
+    },
+    {
+      "service_name": "spring-aop",
+      "file_count": 300,
+      "total_size_bytes": 1241534,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.989
+    },
+    {
+      "service_name": "spring-websocket",
+      "file_count": 257,
+      "total_size_bytes": 1222060,
+      "outbound_dependencies": 1,
+      "inbound_dependencies": 0,
+      "isolation_score": 0.989,
+      "extraction_risk": "low",
+      "confidence": 0.986
+    },
+    {
+      "service_name": "spring-tx",
+      "file_count": 241,
+      "total_size_bytes": 1302687,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.989
+    },
+    {
+      "service_name": "spring-expression",
+      "file_count": 198,
+      "total_size_bytes": 1679700,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "spring-jms",
+      "file_count": 197,
+      "total_size_bytes": 1264206,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "spring-orm",
+      "file_count": 152,
+      "total_size_bytes": 877980,
+      "outbound_dependencies": 1,
+      "inbound_dependencies": 0,
+      "isolation_score": 0.989,
+      "extraction_risk": "low",
+      "confidence": 0.987
+    },
+    {
+      "service_name": "spring-context-support",
+      "file_count": 142,
+      "total_size_bytes": 640844,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "spring-r2dbc",
+      "file_count": 101,
+      "total_size_bytes": 475910,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "spring-core-test",
+      "file_count": 65,
+      "total_size_bytes": 258632,
+      "outbound_dependencies": 1,
+      "inbound_dependencies": 0,
+      "isolation_score": 0.989,
+      "extraction_risk": "low",
+      "confidence": 0.988
+    },
+    {
+      "service_name": "spring-aspects",
+      "file_count": 51,
+      "total_size_bytes": 126598,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "spring-oxm",
+      "file_count": 48,
+      "total_size_bytes": 204025,
+      "outbound_dependencies": 1,
+      "inbound_dependencies": 0,
+      "isolation_score": 0.989,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "spring-context-indexer",
+      "file_count": 46,
+      "total_size_bytes": 72902,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "integration-tests",
+      "file_count": 41,
+      "total_size_bytes": 158838,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.973
+    },
+    {
+      "service_name": "workflows",
+      "file_count": 9,
+      "total_size_bytes": 17634,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "actions",
+      "file_count": 7,
+      "total_size_bytes": 8787,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.956
+    },
+    {
+      "service_name": "buildsrc",
+      "file_count": 4,
+      "total_size_bytes": 6697,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "gradle",
+      "file_count": 3,
+      "total_size_bytes": 9423,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "notifications",
+      "file_count": 3,
+      "total_size_bytes": 12841,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.6
+    },
+    {
+      "service_name": "spring-instrument",
+      "file_count": 3,
+      "total_size_bytes": 3116,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "checkstyle",
+      "file_count": 2,
+      "total_size_bytes": 26964,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "issue_template",
+      "file_count": 2,
+      "total_size_bytes": 785,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "build",
+      "file_count": 1,
+      "total_size_bytes": 2995,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "contributing",
+      "file_count": 1,
+      "total_size_bytes": 7087,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "dco",
+      "file_count": 1,
+      "total_size_bytes": 27,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "framework-api",
+      "file_count": 1,
+      "total_size_bytes": 3526,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "framework-bom",
+      "file_count": 1,
+      "total_size_bytes": 407,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "framework-platform",
+      "file_count": 1,
+      "total_size_bytes": 6508,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "idea",
+      "file_count": 1,
+      "total_size_bytes": 6216,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "import-into-eclipse",
+      "file_count": 1,
+      "total_size_bytes": 4926,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "import-into-intellij-idea",
+      "file_count": 1,
+      "total_size_bytes": 1815,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "license",
+      "file_count": 1,
+      "total_size_bytes": 11360,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "nohttp",
+      "file_count": 1,
+      "total_size_bytes": 712,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "readme",
+      "file_count": 1,
+      "total_size_bytes": 3012,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "security",
+      "file_count": 1,
+      "total_size_bytes": 612,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 12,
+      "isolation_score": 0.87,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "settings",
+      "file_count": 1,
+      "total_size_bytes": 1282,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 1,
+      "isolation_score": 0.989,
+      "extraction_risk": "low",
+      "confidence": 0.99
+    },
+    {
+      "service_name": "users",
+      "file_count": 1,
+      "total_size_bytes": 1229,
+      "outbound_dependencies": 0,
+      "inbound_dependencies": 0,
+      "isolation_score": 1.0,
+      "extraction_risk": "low",
+      "confidence": 0.6
+    }
+  ],
+  "overall_score": {
+    "overall_score": 95.65,
+    "grade": "A",
+    "coupling_score": 99.37,
+    "cohesion_score": 99.89,
+    "shared_file_score": 81.89,
+    "circular_dependency_score": 100,
+    "confidence_score": 97.11
+  }
+}

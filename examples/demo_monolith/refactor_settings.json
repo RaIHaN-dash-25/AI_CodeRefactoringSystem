@@ -1,0 +1,14 @@
+{
+  "test_command": "PYTHONPATH=. python3 -m pytest -q",
+  "preferred_domains": [
+    "users",
+    "orders",
+    "payments",
+    "notifications"
+  ],
+  "shared_tokens": [
+    "common",
+    "config",
+    "utils"
+  ]
+}

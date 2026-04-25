@@ -1,0 +1,10 @@
+{
+  "service_name": "framework-docs",
+  "depends_on": [],
+  "vetoed": false,
+  "veto_reason": "",
+  "copied_files": 405,
+  "rationale": "Grouped from domain 'framework-docs' using weighted static signals (paths, imports, routes, entities).",
+  "llm_used": false,
+  "llm_refactor_notes_file": ""
+}

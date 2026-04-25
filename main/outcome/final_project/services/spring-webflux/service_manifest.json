@@ -1,0 +1,12 @@
+{
+  "service_name": "spring-webflux",
+  "depends_on": [
+    "security"
+  ],
+  "vetoed": false,
+  "veto_reason": "",
+  "copied_files": 476,
+  "rationale": "Grouped from domain 'spring-webflux' using weighted static signals (paths, imports, routes, entities).",
+  "llm_used": false,
+  "llm_refactor_notes_file": ""
+}

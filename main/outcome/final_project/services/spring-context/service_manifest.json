@@ -1,0 +1,13 @@
+{
+  "service_name": "spring-context",
+  "depends_on": [
+    "security",
+    "settings"
+  ],
+  "vetoed": false,
+  "veto_reason": "",
+  "copied_files": 1435,
+  "rationale": "Grouped from domain 'spring-context' using weighted static signals (paths, imports, routes, entities).",
+  "llm_used": true,
+  "llm_refactor_notes_file": "llm_refactor_notes.md"
+}

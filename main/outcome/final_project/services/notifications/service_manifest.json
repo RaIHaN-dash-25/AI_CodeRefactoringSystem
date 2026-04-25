@@ -1,0 +1,10 @@
+{
+  "service_name": "notifications",
+  "depends_on": [],
+  "vetoed": false,
+  "veto_reason": "",
+  "copied_files": 3,
+  "rationale": "Grouped from domain 'notifications' using weighted static signals (paths, imports, routes, entities).",
+  "llm_used": false,
+  "llm_refactor_notes_file": ""
+}

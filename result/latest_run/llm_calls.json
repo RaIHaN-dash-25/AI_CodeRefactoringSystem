@@ -1,0 +1,208 @@
+[
+  {
+    "status": "cache_bypassed",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Review candidate service boundaries for a monolith migration.\nDo not invent new files. You may keep the same services, adjust confidence, and improve rationale.\nReturn strict JSON only.\n\nPrimary langu"
+  },
+  {
+    "status": "error",
+    "model": "gemini-2.5-flash",
+    "error": "HTTP Error 429: Too Many Requests",
+    "prompt_preview": "Review candidate service boundaries for a monolith migration.\nDo not invent new files. You may keep the same services, adjust confidence, and improve rationale.\nReturn strict JSON only.\n\nPrimary langu",
+    "bypass_cache": true
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Choose the safest extraction order for a monolith-to-microservice migration.\nReturn strict JSON only. Prioritize low-risk, lower-coupled, higher-confidence services first.\n\nServices: [{'service_name':",
+    "response_preview": "```json\n{\n  \"extraction_order\": [\n    \"security\",\n    \"settings\",\n    \"build\",\n    \"contributing\",\n    \"dco\",\n    \"framework-api\",\n    \"framework-bom\",\n    \"framework-platform\",\n    \"idea\",\n    \"impor",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Review candidate services and decide which ones should be postponed.\nVeto only when coupling/shared overlap makes extraction risky.\nReturn strict JSON only.\n\nPrimary language: java\nFrameworks: ['react",
+    "response_preview": "```json\n{\n  \"service_reviews\": [\n    {\n      \"service_name\": \"spring-context\",\n      \"veto\": true,\n      \"reason\": \"Core Spring component with significant file count (1547) and shared files (112). It ",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-context\nDepends on: ['security', 'settings']\nFiles: ['spring-context/spring-co",
+    "response_preview": "```markdown\n## Refactoring Notes: Extracting `spring-context` Service\n\n**Goal:** Extract `spring-context` into a standalone service/module.\n\n### 1. New Module Setup\n\n*   **Module Name:** `spring-conte",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-test\nDepends on: ['security']\nFiles: ['spring-test/spring-test.gradle', 'sprin",
+    "response_preview": "Here are practical refactoring notes for extracting the `spring-test` service into its own independent module or repository.\n\n### Refactoring Notes for `spring-test` Extraction\n\n1.  **Create New Proje",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-web\nDepends on: ['security']\nFiles: ['spring-web/spring-web.gradle', 'spring-w",
+    "response_preview": "```markdown\n## Refactoring Notes: Extracting `spring-web` Service\n\n**Goal:** Extract `spring-web` into a standalone Gradle module.\n\n**Current State Analysis:**\n*   `spring-web` is defined by `spring-w",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-core\nDepends on: ['security']\nFiles: ['spring-core/spring-core.gradle', 'sprin",
+    "response_preview": "Here are practical refactoring notes for extracting the `spring-core` service/module, focusing on the provided files and dependencies.\n\n---\n\n### Refactoring Notes: Extracting `spring-core` Service\n\n**",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-beans\nDepends on: ['security']\nFiles: ['spring-beans/spring-beans.gradle', 'sp",
+    "response_preview": "Here are practical refactoring notes for extracting the `spring-beans` service into its own module or project.\n\n**Goal:** Extract `spring-beans` into a separate, self-contained module.\n\n**Current Stat",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-webmvc\nDepends on: ['security']\nFiles: ['spring-webmvc/spring-webmvc.gradle', ",
+    "response_preview": "Here are practical refactoring notes for extracting the `spring-webmvc` service, based on the provided files and dependencies:\n\n### Refactoring Notes: Extracting `spring-webmvc`\n\nThe goal is to extrac",
+    "bypass_cache": false
+  },
+  {
+    "status": "error",
+    "model": "gemini-2.5-flash",
+    "error": "HTTP Error 429: Too Many Requests",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-webflux\nDepends on: ['security']\nFiles: ['spring-webflux/spring-webflux.gradle",
+    "bypass_cache": false
+  },
+  {
+    "status": "error",
+    "model": "gemini-2.5-flash",
+    "error": "HTTP Error 429: Too Many Requests",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: framework-docs\nDepends on: []\nFiles: ['framework-docs/antora-playbook.yml', 'framewor",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-jdbc\nDepends on: []\nFiles: ['spring-jdbc/spring-jdbc.gradle', 'spring-jdbc/src",
+    "response_preview": "Here are practical refactoring notes for extracting the `spring-jdbc` service, based on the provided files.\n\n### Refactoring Notes: Extracting `spring-jdbc` Service\n\nThe provided files already represe",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-messaging\nDepends on: ['security']\nFiles: ['spring-messaging/spring-messaging.",
+    "response_preview": "```markdown\n### Refactoring Notes: Extracting `spring-messaging` Service\n\n**Goal:** Extract `spring-messaging` into a standalone module/service.\n\n**Current State Analysis:**\n*   The `spring-messaging`",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-aop\nDepends on: []\nFiles: ['spring-aop/spring-aop.gradle', 'spring-aop/src/mai",
+    "response_preview": "Here are practical refactoring notes for extracting the `spring-aop` service.\n\n**Goal:** Extract the `spring-aop` module into its own deployable unit (e.g., a separate repository or a top-level module",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-websocket\nDepends on: ['security']\nFiles: ['spring-websocket/spring-websocket.",
+    "response_preview": "Here are practical refactoring notes for extracting the `spring-websocket` service into its own independent project.\n\n---\n\n### Refactoring Notes: Extracting `spring-websocket` Service\n\n**Goal:** Isola",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-tx\nDepends on: []\nFiles: ['spring-tx/spring-tx.gradle', 'spring-tx/src/main/ja",
+    "response_preview": "Here are practical refactoring notes for extracting the `spring-tx` service into its own module.\n\n### Refactoring Notes: Extracting `spring-tx`\n\n**Goal:** Isolate `spring-tx` into a dedicated Gradle m",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-expression\nDepends on: []\nFiles: ['spring-expression/spring-expression.gradle'",
+    "response_preview": "Here are practical refactoring notes for extracting the `spring-expression` service.\n\n## Refactoring Notes: Extracting `spring-expression` Service\n\nThe goal is to move the `spring-expression` module i",
+    "bypass_cache": false
+  },
+  {
+    "status": "error",
+    "model": "gemini-2.5-flash",
+    "error": "HTTP Error 429: Too Many Requests",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-jms\nDepends on: []\nFiles: ['spring-jms/spring-jms.gradle', 'spring-jms/src/mai",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-orm\nDepends on: ['security']\nFiles: ['spring-orm/spring-orm.gradle', 'spring-o",
+    "response_preview": "Here are practical refactoring notes for extracting the `spring-orm` service:\n\n### Refactoring Notes: Extracting `spring-orm`\n\n**Goal:** Extract `spring-orm` into its own independent service/module.\n\n",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-context-support\nDepends on: []\nFiles: ['spring-context-support/spring-context-",
+    "response_preview": "Here are practical refactoring notes for extracting the `CaffeineCache` service into its own module.\n\n### Refactoring Notes for Extracting Caffeine Cache Support\n\n**Goal:** Extract `org.springframewor",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-r2dbc\nDepends on: []\nFiles: ['spring-r2dbc/spring-r2dbc.gradle', 'spring-r2dbc",
+    "response_preview": "Here are practical refactoring notes for extracting the `spring-r2dbc` service into an independent module/artifact.\n\n---\n\n## Refactoring Notes: Extracting `spring-r2dbc` Service\n\n**Goal:** To make `sp",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-core-test\nDepends on: ['security']\nFiles: ['spring-core-test/spring-core-test.",
+    "response_preview": "```markdown\n# Refactoring Notes: Extracting `spring-core-test`\n\n**Goal:** Extract the `spring-core-test` module into a new, independent service module. Based on its content (AOT agent, `RuntimeHintsAg",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-aspects\nDepends on: []\nFiles: ['spring-aspects/spring-aspects.gradle', 'spring",
+    "response_preview": "```markdown\n### Practical Refactoring Notes for Extracting `spring-aspects` Service\n\nThe objective is to extract the `spring-aspects` module into a standalone service or independent project.\n\n#### 1. ",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-oxm\nDepends on: ['security']\nFiles: ['spring-oxm/spring-oxm.gradle', 'spring-o",
+    "response_preview": "```markdown\n## Refactoring Notes for Extracting `spring-oxm` Service\n\nThese notes outline the practical steps and considerations for extracting the `spring-oxm` service into its own independent Gradle",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: spring-context-indexer\nDepends on: []\nFiles: ['spring-context-indexer/spring-context-",
+    "response_preview": "Here are practical refactoring notes for extracting the `spring-context-indexer` service into its own independent project/repository.\n\n### Refactoring Notes for `spring-context-indexer` Extraction\n\n**",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Give practical refactoring notes for extracting this service.\nDo not invent files.\nReturn markdown only.\n\nService: integration-tests\nDepends on: []\nFiles: ['integration-tests/integration-tests.gradle'",
+    "response_preview": "Here are practical refactoring notes for extracting the `integration-tests` service.\n\n---\n\n### Refactoring Notes: Extracting `integration-tests` Service\n\n**Goal:** Extract the `integration-tests` modu",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_hit",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Summarize the migration strategy in markdown.\nPrimary language: java\nFrameworks: ['react', 'spring']\nOrdered extraction: ['build', 'buildsrc', 'checkstyle', 'contributing', 'dco', 'framework-api', 'fr",
+    "response_preview": "## Migration Strategy\n\n### Rollout Strategy\n\nA phased, module-by-module migration will be employed, prioritizing core dependencies before application-specific logic.\n\n1.  **Build & Core Utilities (Gra",
+    "bypass_cache": false
+  },
+  {
+    "status": "cache_bypassed",
+    "model": "gemini-2.5-flash",
+    "prompt_preview": "Review this refactoring validation state and summarize the next best fix.\nReturn 3-5 concise sentences only.\n\nPrimary language: java\nFrameworks: ['react', 'spring']\nChecks: {'final_project_exists': Tr"
+  },
+  {
+    "status": "error",
+    "model": "gemini-2.5-flash",
+    "error": "HTTP Error 429: Too Many Requests",
+    "prompt_preview": "Review this refactoring validation state and summarize the next best fix.\nReturn 3-5 concise sentences only.\n\nPrimary language: java\nFrameworks: ['react', 'spring']\nChecks: {'final_project_exists': Tr",
+    "bypass_cache": true
+  }
+]

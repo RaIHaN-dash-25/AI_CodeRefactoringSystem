@@ -1,0 +1,10 @@
+{
+  "service_name": "spring-tx",
+  "depends_on": [],
+  "vetoed": false,
+  "veto_reason": "",
+  "copied_files": 226,
+  "rationale": "Grouped from domain 'spring-tx' using weighted static signals (paths, imports, routes, entities).",
+  "llm_used": true,
+  "llm_refactor_notes_file": "llm_refactor_notes.md"
+}

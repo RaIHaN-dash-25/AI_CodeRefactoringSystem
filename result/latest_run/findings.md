@@ -1,0 +1,168 @@
+# Findings
+
+- Primary language: java
+- Detected frameworks: react, spring
+- Candidate services: 46
+- Generated service folders: 46
+- Files copied into outcome: 10384
+- Validation passed: False
+- Reasoning mode: deterministic
+
+## Service proposals
+- **spring-context**: ALLOWED; confidence=0.988; depends on ['security', 'settings']
+- **spring-test**: ALLOWED; confidence=0.984; depends on ['security']
+- **spring-web**: ALLOWED; confidence=0.99; depends on ['security']
+- **spring-core**: ALLOWED; confidence=0.989; depends on ['security']
+- **spring-beans**: ALLOWED; confidence=0.989; depends on ['security']
+- **spring-webmvc**: ALLOWED; confidence=0.989; depends on ['security']
+- **spring-webflux**: ALLOWED; confidence=0.989; depends on ['security']
+- **framework-docs**: ALLOWED; confidence=0.988; depends on ['none']
+- **spring-jdbc**: ALLOWED; confidence=0.99; depends on ['none']
+- **spring-messaging**: ALLOWED; confidence=0.975; depends on ['security']
+- **spring-aop**: ALLOWED; confidence=0.989; depends on ['none']
+- **spring-websocket**: ALLOWED; confidence=0.986; depends on ['security']
+- **spring-tx**: ALLOWED; confidence=0.989; depends on ['none']
+- **spring-expression**: ALLOWED; confidence=0.99; depends on ['none']
+- **spring-jms**: ALLOWED; confidence=0.99; depends on ['none']
+- **spring-orm**: ALLOWED; confidence=0.987; depends on ['security']
+- **spring-context-support**: ALLOWED; confidence=0.99; depends on ['none']
+- **spring-r2dbc**: ALLOWED; confidence=0.99; depends on ['none']
+- **spring-core-test**: ALLOWED; confidence=0.988; depends on ['security']
+- **spring-aspects**: ALLOWED; confidence=0.99; depends on ['none']
+- **spring-oxm**: ALLOWED; confidence=0.99; depends on ['security']
+- **spring-context-indexer**: ALLOWED; confidence=0.99; depends on ['none']
+- **integration-tests**: ALLOWED; confidence=0.973; depends on ['none']
+- **workflows**: ALLOWED; confidence=0.99; depends on ['none']
+- **actions**: ALLOWED; confidence=0.956; depends on ['none']
+- **buildsrc**: ALLOWED; confidence=0.99; depends on ['none']
+- **gradle**: ALLOWED; confidence=0.99; depends on ['none']
+- **notifications**: ALLOWED; confidence=0.6; depends on ['none']
+- **spring-instrument**: ALLOWED; confidence=0.99; depends on ['none']
+- **checkstyle**: ALLOWED; confidence=0.99; depends on ['none']
+- **issue_template**: ALLOWED; confidence=0.99; depends on ['none']
+- **build**: ALLOWED; confidence=0.99; depends on ['none']
+- **contributing**: ALLOWED; confidence=0.99; depends on ['none']
+- **dco**: ALLOWED; confidence=0.99; depends on ['none']
+- **framework-api**: ALLOWED; confidence=0.99; depends on ['none']
+- **framework-bom**: ALLOWED; confidence=0.99; depends on ['none']
+- **framework-platform**: ALLOWED; confidence=0.99; depends on ['none']
+- **idea**: ALLOWED; confidence=0.99; depends on ['none']
+- **import-into-eclipse**: ALLOWED; confidence=0.99; depends on ['none']
+- **import-into-intellij-idea**: ALLOWED; confidence=0.99; depends on ['none']
+- **license**: ALLOWED; confidence=0.99; depends on ['none']
+- **nohttp**: ALLOWED; confidence=0.99; depends on ['none']
+- **readme**: ALLOWED; confidence=0.99; depends on ['none']
+- **security**: ALLOWED; confidence=0.99; depends on ['none']
+- **settings**: ALLOWED; confidence=0.99; depends on ['none']
+- **users**: ALLOWED; confidence=0.6; depends on ['none']
+
+## Notes
+- Detected primary language: java
+- Detected frameworks: react, spring
+- Architect Agent used weighted static boundary analysis.
+- LLM cache was bypassed for fresh architectural reasoning.
+- Dependency Reviewer used rule-based analysis because Gemini was unavailable.
+- Dependency review blocked 0 services.
+- Refactor Agent used Gemini, but fallback was required for some outputs.
+- Test Agent used Gemini for failure diagnosis.
+
+## Validation messages
+- Service validation [spring-context]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-test]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-web]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-core]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-beans]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-webmvc]: exists=True, has_files=True, file_count=1, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-webflux]: exists=True, has_files=True, file_count=1, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [framework-docs]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-jdbc]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-messaging]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-aop]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-websocket]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-tx]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-expression]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-jms]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-orm]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-context-support]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-r2dbc]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-core-test]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-aspects]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-oxm]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-context-indexer]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [integration-tests]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [workflows]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [actions]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [buildsrc]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [gradle]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [notifications]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [spring-instrument]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [checkstyle]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [issue_template]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [build]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [contributing]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [dco]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [framework-api]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [framework-bom]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [framework-platform]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [idea]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [import-into-eclipse]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [import-into-intellij-idea]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [license]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [nohttp]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [readme]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [security]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [settings]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Service validation [users]: exists=True, has_files=False, file_count=0, has_manifest=False, has_entrypoint_candidate=False, vetoed=False
+- Cross-service dependency violations: 0
+- Outbound dependency counts: {"actions": 0, "build": 0, "buildsrc": 0, "checkstyle": 0, "contributing": 0, "dco": 0, "framework-api": 0, "framework-bom": 0, "framework-docs": 0, "framework-platform": 0, "gradle": 0, "idea": 0, "import-into-eclipse": 0, "import-into-intellij-idea": 0, "integration-tests": 0, "issue_template": 0, "license": 0, "nohttp": 0, "notifications": 0, "readme": 0, "security": 0, "settings": 0, "spring-aop": 0, "spring-aspects": 0, "spring-beans": 0, "spring-context": 0, "spring-context-indexer": 0, "spring-context-support": 0, "spring-core": 0, "spring-core-test": 0, "spring-expression": 0, "spring-instrument": 0, "spring-jdbc": 0, "spring-jms": 0, "spring-messaging": 0, "spring-orm": 0, "spring-oxm": 0, "spring-r2dbc": 0, "spring-test": 0, "spring-tx": 0, "spring-web": 0, "spring-webflux": 0, "spring-webmvc": 0, "spring-websocket": 0, "users": 0, "workflows": 0}
+- Generated Python files inspected: 3
+- Syntax errors found: 0
+- Monolith-style import warnings: 0
+- No repo-specific test command configured; deterministic validation only.
+- Generated project smoke check inspected 3 Python files.
+- Service isolation score [spring-context]: 0.600
+- Service isolation score [spring-test]: 0.600
+- Service isolation score [spring-web]: 0.600
+- Service isolation score [spring-core]: 0.600
+- Service isolation score [spring-beans]: 0.600
+- Service isolation score [spring-webmvc]: 0.900
+- Service isolation score [spring-webflux]: 0.900
+- Service isolation score [framework-docs]: 0.600
+- Service isolation score [spring-jdbc]: 0.600
+- Service isolation score [spring-messaging]: 0.600
+- Service isolation score [spring-aop]: 0.600
+- Service isolation score [spring-websocket]: 0.600
+- Service isolation score [spring-tx]: 0.600
+- Service isolation score [spring-expression]: 0.600
+- Service isolation score [spring-jms]: 0.600
+- Service isolation score [spring-orm]: 0.600
+- Service isolation score [spring-context-support]: 0.600
+- Service isolation score [spring-r2dbc]: 0.600
+- Service isolation score [spring-core-test]: 0.600
+- Service isolation score [spring-aspects]: 0.600
+- Service isolation score [spring-oxm]: 0.600
+- Service isolation score [spring-context-indexer]: 0.600
+- Service isolation score [integration-tests]: 0.600
+- Service isolation score [workflows]: 0.600
+- Service isolation score [actions]: 0.600
+- Service isolation score [buildsrc]: 0.600
+- Service isolation score [gradle]: 0.600
+- Service isolation score [notifications]: 0.600
+- Service isolation score [spring-instrument]: 0.600
+- Service isolation score [checkstyle]: 0.600
+- Service isolation score [issue_template]: 0.600
+- Service isolation score [build]: 0.600
+- Service isolation score [contributing]: 0.600
+- Service isolation score [dco]: 0.600
+- Service isolation score [framework-api]: 0.600
+- Service isolation score [framework-bom]: 0.600
+- Service isolation score [framework-platform]: 0.600
+- Service isolation score [idea]: 0.600
+- Service isolation score [import-into-eclipse]: 0.600
+- Service isolation score [import-into-intellij-idea]: 0.600
+- Service isolation score [license]: 0.600
+- Service isolation score [nohttp]: 0.600
+- Service isolation score [readme]: 0.600
+- Service isolation score [security]: 0.600
+- Service isolation score [settings]: 0.600
+- Service isolation score [users]: 0.600

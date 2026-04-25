@@ -1,0 +1,12 @@
+{
+  "service_name": "spring-core",
+  "depends_on": [
+    "security"
+  ],
+  "vetoed": false,
+  "veto_reason": "",
+  "copied_files": 289,
+  "rationale": "Grouped from domain 'spring-core' using weighted static signals (paths, imports, routes, entities).",
+  "llm_used": true,
+  "llm_refactor_notes_file": "llm_refactor_notes.md"
+}

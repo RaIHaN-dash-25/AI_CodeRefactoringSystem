@@ -1,0 +1,487 @@
+[
+  {
+    "service_name": "spring-context",
+    "depends_on": [
+      "security",
+      "settings"
+    ],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1435,
+    "rationale": "Grouped from domain 'spring-context' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-test",
+    "depends_on": [
+      "security"
+    ],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1376,
+    "rationale": "Grouped from domain 'spring-test' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-web",
+    "depends_on": [
+      "security"
+    ],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1189,
+    "rationale": "Grouped from domain 'spring-web' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-core",
+    "depends_on": [
+      "security"
+    ],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 289,
+    "rationale": "Grouped from domain 'spring-core' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-beans",
+    "depends_on": [
+      "security"
+    ],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 590,
+    "rationale": "Grouped from domain 'spring-beans' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-webmvc",
+    "depends_on": [
+      "security"
+    ],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 582,
+    "rationale": "Grouped from domain 'spring-webmvc' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-webflux",
+    "depends_on": [
+      "security"
+    ],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 476,
+    "rationale": "Grouped from domain 'spring-webflux' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "framework-docs",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 405,
+    "rationale": "Grouped from domain 'framework-docs' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "spring-jdbc",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 215,
+    "rationale": "Grouped from domain 'spring-jdbc' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-messaging",
+    "depends_on": [
+      "security"
+    ],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 335,
+    "rationale": "Grouped from domain 'spring-messaging' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-aop",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 272,
+    "rationale": "Grouped from domain 'spring-aop' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-websocket",
+    "depends_on": [
+      "security"
+    ],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 211,
+    "rationale": "Grouped from domain 'spring-websocket' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-tx",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 226,
+    "rationale": "Grouped from domain 'spring-tx' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-expression",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 192,
+    "rationale": "Grouped from domain 'spring-expression' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-jms",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 145,
+    "rationale": "Grouped from domain 'spring-jms' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "spring-orm",
+    "depends_on": [
+      "security"
+    ],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 152,
+    "rationale": "Grouped from domain 'spring-orm' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-context-support",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 130,
+    "rationale": "Grouped from domain 'spring-context-support' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-r2dbc",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 44,
+    "rationale": "Grouped from domain 'spring-r2dbc' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-core-test",
+    "depends_on": [
+      "security"
+    ],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 24,
+    "rationale": "Grouped from domain 'spring-core-test' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-aspects",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 44,
+    "rationale": "Grouped from domain 'spring-aspects' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-oxm",
+    "depends_on": [
+      "security"
+    ],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 43,
+    "rationale": "Grouped from domain 'spring-oxm' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "spring-context-indexer",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 46,
+    "rationale": "Grouped from domain 'spring-context-indexer' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "integration-tests",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 25,
+    "rationale": "Grouped from domain 'integration-tests' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": true,
+    "llm_refactor_notes_file": "llm_refactor_notes.md"
+  },
+  {
+    "service_name": "workflows",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 9,
+    "rationale": "Grouped from domain 'workflows' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "actions",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 7,
+    "rationale": "Grouped from domain 'actions' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "buildsrc",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 3,
+    "rationale": "Grouped from domain 'buildsrc' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "gradle",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 3,
+    "rationale": "Grouped from domain 'gradle' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "notifications",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 3,
+    "rationale": "Grouped from domain 'notifications' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "spring-instrument",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 3,
+    "rationale": "Grouped from domain 'spring-instrument' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "checkstyle",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 2,
+    "rationale": "Grouped from domain 'checkstyle' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "issue_template",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'issue_template' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "build",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'build' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "contributing",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'contributing' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "dco",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'dco' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "framework-api",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'framework-api' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "framework-bom",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'framework-bom' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "framework-platform",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'framework-platform' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "idea",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'idea' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "import-into-eclipse",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'import-into-eclipse' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "import-into-intellij-idea",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'import-into-intellij-idea' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "license",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'license' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "nohttp",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'nohttp' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "readme",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'readme' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "security",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'security' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "settings",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'settings' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  },
+  {
+    "service_name": "users",
+    "depends_on": [],
+    "vetoed": false,
+    "veto_reason": "",
+    "copied_files": 1,
+    "rationale": "Grouped from domain 'users' using weighted static signals (paths, imports, routes, entities).",
+    "llm_used": false,
+    "llm_refactor_notes_file": ""
+  }
+]

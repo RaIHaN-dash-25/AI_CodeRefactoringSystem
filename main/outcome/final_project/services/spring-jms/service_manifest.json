@@ -1,0 +1,10 @@
+{
+  "service_name": "spring-jms",
+  "depends_on": [],
+  "vetoed": false,
+  "veto_reason": "",
+  "copied_files": 145,
+  "rationale": "Grouped from domain 'spring-jms' using weighted static signals (paths, imports, routes, entities).",
+  "llm_used": false,
+  "llm_refactor_notes_file": ""
+}

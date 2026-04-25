@@ -1,0 +1,10 @@
+{
+  "service_name": "workflows",
+  "depends_on": [],
+  "vetoed": false,
+  "veto_reason": "",
+  "copied_files": 9,
+  "rationale": "Grouped from domain 'workflows' using weighted static signals (paths, imports, routes, entities).",
+  "llm_used": false,
+  "llm_refactor_notes_file": ""
+}

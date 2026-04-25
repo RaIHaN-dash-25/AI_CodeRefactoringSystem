@@ -1,0 +1,10 @@
+{
+  "service_name": "integration-tests",
+  "depends_on": [],
+  "vetoed": false,
+  "veto_reason": "",
+  "copied_files": 25,
+  "rationale": "Grouped from domain 'integration-tests' using weighted static signals (paths, imports, routes, entities).",
+  "llm_used": true,
+  "llm_refactor_notes_file": "llm_refactor_notes.md"
+}

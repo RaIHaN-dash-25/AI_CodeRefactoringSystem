@@ -1,0 +1,10 @@
+{
+  "service_name": "spring-aop",
+  "depends_on": [],
+  "vetoed": false,
+  "veto_reason": "",
+  "copied_files": 272,
+  "rationale": "Grouped from domain 'spring-aop' using weighted static signals (paths, imports, routes, entities).",
+  "llm_used": true,
+  "llm_refactor_notes_file": "llm_refactor_notes.md"
+}
